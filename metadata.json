@@ -1,0 +1,6 @@
+{
+  "name": "Ukraine Power Grid Cyber-Defense",
+  "description": "Secure SCADA monitoring system for the Ukraine power sector with MFA, intrusion detection, and real-time status tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
